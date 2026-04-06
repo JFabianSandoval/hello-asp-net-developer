@@ -1,5 +1,7 @@
 namespace oop_sample.SCM.Domain.Model.ValueObjects;
-
+/// <summary>
+/// Represents a supplier identifier value object in the Supply Chain Management (SCM) bounded context
+/// </summary>
 public record SupplierID
 {
     public string Identifier { get; init; }

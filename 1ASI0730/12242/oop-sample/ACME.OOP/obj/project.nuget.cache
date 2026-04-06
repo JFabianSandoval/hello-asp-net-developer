@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "bc/k4qnhXK4=",
+  "dgSpecHash": "D692ii7bLaM=",
   "success": true,
   "projectFilePath": "/Users/sandoval/Desktop/Aplicaciones_Web/1ASI0730/12242/oop-sample/ACME.OOP/ACME.OOP.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "/Users/sandoval/.nuget/packages/microsoft.netcore.app.ref/6.0.36/microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "/Users/sandoval/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.36/microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512",
+    "/Users/sandoval/.nuget/packages/microsoft.netcore.app.host.osx-arm64/6.0.36/microsoft.netcore.app.host.osx-arm64.6.0.36.nupkg.sha512"
+  ],
   "logs": []
 }
