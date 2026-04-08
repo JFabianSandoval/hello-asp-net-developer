@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ACME.OOP")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3ed36cf3721fd50c7a2f70851f3a231c441aac51")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5357c1b248f87addef9dcca831483cf0c60541b9")]
 [assembly: System.Reflection.AssemblyProductAttribute("ACME.OOP")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ACME.OOP")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
